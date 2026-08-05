@@ -1,0 +1,22 @@
+import React from 'react';
+
+const Weather = ({weather, message}) => {
+    if(message) {
+        return (
+            <div className={'infoWeath'}>
+                <p>{message}</p>
+            </div>
+        )
+    }else {
+        return (
+            <div className={'infoWeath'}>
+                <p>Location: {weather.country}, {weather.city}</p>
+                <p>Temp: {weather.temp}</p>
+                <p>Pressure: {weather.pressure}</p>
+                <p>Sunset: {weather.sunset?.toLocaleTimeString()}</p>
+            </div>
+        );}
+};
+
+
+export default Weather;
